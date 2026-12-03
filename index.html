@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FIRSTPLAY – Buy music straight from the artist</title>
+<meta name="description" content="FIRSTPLAY prototype: artists sell their music directly to fans.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-bar">Prototype · demo data · no real payments</div>
+<header class="top">
+  <a href="#/" class="logo">FIRST<span>PLAY</span></a>
+  <nav>
+    <a href="#/">Discover</a>
+    <a href="#/library">Library</a>
+    <a href="#/studio">Artist Studio</a>
+    <a href="#/cart" class="cart-link">Cart <b id="cartCount">0</b></a>
+  </nav>
+</header>
+<main id="app"></main>
+<div id="player" class="player hidden">
+  <div class="p-cover" id="pCover"></div>
+  <div class="p-info"><b id="pTitle"></b><small id="pArtist"></small>
+    <div class="p-bar"><i id="pProg"></i></div></div>
+  <button id="pToggle" class="p-btn">❚❚</button>
+  <small class="p-note">30s preview</small>
+</div>
+<div id="toast" class="toast"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
